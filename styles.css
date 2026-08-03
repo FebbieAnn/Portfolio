@@ -1,0 +1,215 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: #FFFFFF;
+    width: 100%;
+}
+
+.page-wrapper {
+    width: 100%;
+    overflow: hidden;
+    /* Collapse layout height to match scaled canvas */
+    /*height: calc(6330px * (250vw / 1440))*/
+}
+
+.portfolio {
+    position: relative;
+    width: 1440px;
+    height: 6330px;
+    background: #FFFFFF;
+    overflow: hidden;
+    /* transform: scale(calc(100vw / 1440)); */
+    transform-origin: top left;
+}
+
+.portfolio img {
+    display: block;
+    object-fit: cover;
+}
+
+.abs {
+    position: absolute;
+}
+
+/* Typography helpers */
+.font-upheaval {
+    font-family: 'Upheaval', 'Upheaval TT (BRK)',cursive ;
+    font-weight: 400;
+}
+
+.font-jersey {
+    font-family: 'Jersey 10', cursive;
+    font-weight: 400;
+}
+
+/* Navigation */
+.nav {
+    top: 37px;
+    left: 436px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    z-index: 100;
+}
+
+.nav a {
+    font-family: 'Jersey 10', cursive;
+    font-size: 48px;
+    letter-spacing: 0.01em;
+    color: #FFFFFF;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav a:hover {
+    opacity: 0.85;
+}
+
+/* Hero title */
+.hero-title {
+    top: 116px;
+    left: 277px;
+    width: 903px;
+    z-index: 50;
+}
+
+.hero-febbie-shadow {
+    position: absolute;
+    top: 188px;
+    left: 21px;
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 150px;
+    line-height: 1;
+    color: #A1EEFF;
+    -webkit-text-stroke: 2px #A1EEFF;
+    paint-order: stroke fill;
+}
+
+.hero-febbie-main {
+    position: absolute;
+    top: 183px;
+    left: 21px;
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 150px;
+    line-height: 1;
+    color: #FFFFFF;
+    -webkit-text-stroke: 5px #A2EDFF;
+    paint-order: stroke fill;
+}
+
+.hero-escoto-shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 250px;
+    line-height: 0.78;
+    text-align: center;
+    width: 892px;
+    color: #A1EEFF;
+    -webkit-text-stroke: 5px #A1EEFF;
+    paint-order: stroke fill;
+}
+
+.hero-escoto-main {
+    position: absolute;
+    top: 0;
+    left: 6px;
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 250px;
+    line-height: 0.78;
+    text-align: center;
+    width: 892px;
+    color: #FFFFFF;
+    -webkit-text-stroke: 5px #A2EDFF;
+    paint-order: stroke fill;
+}
+
+.hero-escoto-wrap {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 903px;
+    height: 194px;
+}
+
+/* Section headings */
+.section-heading {
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 96px;
+    color: #1A2614;
+    line-height: 1;
+}
+
+.section-body {
+    font-family: 'Jersey 10', cursive;
+    font-size: 50px;
+    color: #1A2614;
+    line-height: 1.15;
+}
+
+.section-body-lg {
+    font-family: 'Jersey 10', cursive;
+    font-size: 60px;
+    color: #1A2614;
+    line-height: 1.15;
+}
+
+/* Contact heading & labels */
+.contact-heading {
+    font-family: 'Upheaval TT (BRK)';
+    font-size: 96px;
+    letter-spacing: 7px;
+    color: #FFFFFF;
+    -webkit-text-stroke: 8px #5B4532;
+    paint-order: stroke fill;
+    line-height: 1;
+}
+
+.contact-label {
+    font-family: 'Jersey 10', cursive;
+    font-size: 64px;
+    color: #F4F4F4;
+    line-height: 1;
+}
+
+.contact-label-name {
+    -webkit-text-stroke: 3px #603D26;
+    paint-order: stroke fill;
+}
+
+.contact-label-email {
+    -webkit-text-stroke: 3px #623F22;
+    paint-order: stroke fill;
+}
+
+.contact-email-icon {
+    left: 343px;
+    top: 6175px;
+    padding: 10px;
+    z-index: 40;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-email-icon img {
+    width: 97px;
+    height: 97px;
+    border: 1px solid #000000;
+    object-fit: cover;
+}
+
