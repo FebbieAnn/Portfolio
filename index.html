@@ -12,22 +12,22 @@
     <title>Febbie Ann Escoto | Portfolio</title>
 </head>
 <body id="Portfolio">
-    <header class="hero" id="Home">
-        <nav class="nav" aria-label="Primary navigation">
+    <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
             <a href="#Home">Home</a>
             <a href="#About">About</a>
             <a href="#Projects">Projects</a>
             <a href="#Contact-me">Contact</a>
-        </nav>
+        </div>
+    </nav>
+    <header class="hero" id="Home">
 
         <img class="hero-folder hero-folder--top" src="images/image 78.png" alt="" aria-hidden="true">
         <img class="hero-bin" src="images/image 96.png" alt="" aria-hidden="true">
         <div class="hero-content">
             <img class="name-bg" src="images/Rectangle 1.png" alt="" aria-hidden="true">
-            <h1 class="home-name" aria-label="Febbie Ann Escoto">
-                <span class="name-line name-line--escoto"><b class="yellow">E</b><b class="pink">S</b><b class="green">C</b><b class="magenta">O</b><b class="purple">T</b><b class="orange">O</b></span>
-                <span class="name-line name-line--febbie"><b class="purple">F</b><b class="teal">E</b><b class="blue">B</b><b class="blue">B</b><b class="orange">I</b><b class="teal">E</b> <b class="red">A</b><b class="orange">N</b><b class="light-pink">N</b></span>
-            </h1>
+            <h1 class="home-name"><img src="images/ESCOTO.png" alt="Escoto"><img src="images/FEBBIE ANN.png" alt="Febbie Ann"></h1>
         </div>
         <img class="hero-folder hero-folder--bottom" src="images/image 78.png" alt="" aria-hidden="true">
         <div class="role-track" aria-label="Graphic Designer, Aspiring UI/UX Designer, Web Designer, Freelancer, Aspiring Network Engineer, 3rd Year College Student">
@@ -38,9 +38,9 @@
 
     <main>
         <section class="about section" id="About" aria-labelledby="about-title">
-            <div class="section-heading">
-                <img src="images/Who am I_.png" alt="">
-                <h2 id="about-title">About me</h2>
+            <div class="about-prompts" aria-hidden="true">
+                <div><img src="images/image 75.png" alt=""><img src="images/Who am I_.png" alt=""></div>
+                <div><img src="images/image 75.png" alt=""><img src="images/Wanna know my bakground_.png" alt=""></div>
             </div>
             <div class="about-grid">
                 <div class="about-portrait">
@@ -48,6 +48,7 @@
                     <img src="images/profile-picture-1f5417.png" alt="Febbie Ann Escoto">
                 </div>
                 <div class="about-copy">
+                    <h2 id="about-title">About me</h2>
                     <p>My name is Febbie Ann Escoto, and I'm passionate about graphic design, UI/UX design, and leveraging technology to create engaging, user-centered digital experiences.</p>
                     <p>Guided by the motto, “Your work isn't for everyone. Stop trying to please the crowd,” I believe meaningful design comes from authenticity, purpose, and solving real problems rather than trying to satisfy everyone.</p>
                     <p>Through academic projects, freelance work, and my role as a Multimedia Creative in our student organization, I've gained experience in social media design, branding, and UI design using Canva, Adobe Photoshop, Adobe Illustrator, and Figma.</p>
@@ -78,17 +79,21 @@
                 <img src="images/Group 10.png" alt="" aria-hidden="true">
                 <h2 id="Title-project">Projects</h2>
             </div>
-            <div class="project-grid">
-                <article class="project-card project-card--wide"><button class="project-preview" type="button"><img src="images/fb-cover.png" alt="Facebook cover design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/jisulife.png" alt="Jisulife project"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/pricelist.png" alt="Price list design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/ssite-logos.png" alt="SSITE logo designs"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/pubmat-opening.png" alt="Publication material design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/burger.png" alt="Burger design project"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/ssite-polo.png" alt="SSITE polo design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/Branding LOGO 1.png" alt="Branding logo design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/PACKET DEFENDERS 1.png" alt="Packet Defenders design"></button></article>
-                <article class="project-card"><button class="project-preview" type="button"><img src="images/CRIMSON BYTEBUSTERS(2) 1.png" alt="Crimson Bytebusters design"></button></article>
+            <div class="project-stage">
+                <img class="project-toolbar project-toolbar--left" src="images/image 87.png" alt="" aria-hidden="true">
+                <img class="project-toolbar project-toolbar--right" src="images/Group 6.png" alt="" aria-hidden="true">
+                <div class="project-grid">
+                    <article class="project-card project-card--wide"><button class="project-preview" type="button"><img src="images/fb-cover.png" alt="Facebook cover design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/jisulife.png" alt="Jisulife project"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/pricelist.png" alt="Price list design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/ssite-logos.png" alt="SSITE logo designs"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/pubmat-opening.png" alt="Publication material design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/burger.png" alt="Burger design project"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/ssite-polo.png" alt="SSITE polo design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/Branding LOGO 1.png" alt="Branding logo design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/PACKET DEFENDERS 1.png" alt="Packet Defenders design"></button></article>
+                    <article class="project-card"><button class="project-preview" type="button"><img src="images/CRIMSON BYTEBUSTERS(2) 1.png" alt="Crimson Bytebusters design"></button></article>
+                </div>
             </div>
         </section>
 
