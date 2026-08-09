@@ -1,6 +1,25 @@
 
 window.addEventListener("load", function () {
 
+    const navigation = document.querySelector(".nav");
+    const navToggle = document.querySelector(".nav-toggle");
+
+    if (navigation && navToggle) {
+        navToggle.addEventListener("click", function () {
+            const isOpen = navigation.classList.toggle("open");
+            navToggle.setAttribute("aria-expanded", String(isOpen));
+            navToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navigation.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navigation.classList.remove("open");
+                navToggle.setAttribute("aria-expanded", "false");
+                navToggle.setAttribute("aria-label", "Open navigation menu");
+            });
+        });
+    }
+
     /* =========================
        PROJECT IMAGE MODAL
     ========================= */
@@ -18,11 +37,12 @@ window.addEventListener("load", function () {
 
         image.onclick = function () {
 
-            console.log(image.id + " clicked");
-
             modalImage.src = image.getAttribute("src");
+            modalImage.alt = image.alt;
 
             imageModal.classList.add("show");
+            imageModal.setAttribute("aria-hidden", "false");
+            closeModal.focus();
 
         };
 
@@ -34,6 +54,7 @@ window.addEventListener("load", function () {
     closeModal.onclick = function () {
 
         imageModal.classList.remove("show");
+        imageModal.setAttribute("aria-hidden", "true");
 
     };
 
@@ -45,6 +66,7 @@ window.addEventListener("load", function () {
         if (event.target === imageModal) {
 
             imageModal.classList.remove("show");
+            imageModal.setAttribute("aria-hidden", "true");
 
         }
 
@@ -58,6 +80,7 @@ window.addEventListener("load", function () {
         if (event.key === "Escape") {
 
             imageModal.classList.remove("show");
+            imageModal.setAttribute("aria-hidden", "true");
 
         }
 
