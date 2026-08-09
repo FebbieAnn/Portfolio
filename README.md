@@ -27,8 +27,8 @@ JavaScript
 Formspree
 Figma for layout planning
 
-
-[Insert your GitHub Pages link here]
+Live Website Link (GitHub Pages):
+https://febbieann.github.io/Portfolio/#Home
 
 
 
