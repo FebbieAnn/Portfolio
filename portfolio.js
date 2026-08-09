@@ -18,11 +18,12 @@ window.addEventListener("load", function () {
 
         image.onclick = function () {
 
-            console.log(image.id + " clicked");
-
             modalImage.src = image.getAttribute("src");
+            modalImage.alt = image.alt;
 
             imageModal.classList.add("show");
+            imageModal.setAttribute("aria-hidden", "false");
+            closeModal.focus();
 
         };
 
@@ -34,6 +35,7 @@ window.addEventListener("load", function () {
     closeModal.onclick = function () {
 
         imageModal.classList.remove("show");
+        imageModal.setAttribute("aria-hidden", "true");
 
     };
 
@@ -45,6 +47,7 @@ window.addEventListener("load", function () {
         if (event.target === imageModal) {
 
             imageModal.classList.remove("show");
+            imageModal.setAttribute("aria-hidden", "true");
 
         }
 
@@ -58,6 +61,7 @@ window.addEventListener("load", function () {
         if (event.key === "Escape") {
 
             imageModal.classList.remove("show");
+            imageModal.setAttribute("aria-hidden", "true");
 
         }
 
