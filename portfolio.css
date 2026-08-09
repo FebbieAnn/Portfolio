@@ -19,9 +19,20 @@ button, input, textarea { font: inherit; }
 .hero::after { position: absolute; z-index: -1; right: 0; bottom: 0; left: 0; height: clamp(4rem, 8vw, 6.3rem); content: ""; background: url("images/Rectangle 18.png") center / 100% 100% no-repeat; }
 .hero-content { position: relative; align-self: center; justify-self: center; width: min(86%, 65rem); margin-top: 3rem; text-align: center; }
 .name-bg { position: absolute; top: 47%; left: 50%; z-index: -1; width: min(95%, 62rem); transform: translate(-50%, -50%); }
-.home-name { display: grid; gap: clamp(.4rem, 1vw, 1rem); margin: 0; font-family: "Upheaval TT (BRK)", var(--display); font-size: clamp(4.5rem, 15vw, 13rem); line-height: .76; letter-spacing: clamp(-1rem, -2.7vw, -2rem); text-shadow: 2px 2px 0 #000; }
-.home-name span:first-child { color: #fff91e; }
-.home-name span:last-child { color: #ff4d4e; font-size: .75em; }
+.home-name { display: grid; gap: clamp(.4rem, 1vw, 1rem); margin: 0; font-family: "Upheaval TT (BRK)", var(--display); font-size: clamp(4.5rem, 15vw, 13rem); line-height: .76; letter-spacing: clamp(-1rem, -2.7vw, -2rem); }
+.name-line { display: block; }
+.name-line--febbie { font-size: .75em; }
+.home-name b { font-weight: inherit; text-shadow: 2px 2px 0 #000; }
+.yellow { color: #ffff1e; }
+.pink { color: #ff1952; }
+.green { color: #00c524; }
+.magenta { color: #ff00bf; }
+.purple { color: #8800ff; }
+.orange { color: #ff7402; }
+.teal { color: #00ccb9; }
+.blue { color: #0066ff; }
+.red { color: #ff4d4e; }
+.light-pink { color: #ff86ea; }
 .hero-folder, .hero-bin { position: absolute; width: clamp(4.8rem, 10vw, 9rem); filter: drop-shadow(0 5px 5px rgba(0,0,0,.5)); }
 .hero-folder--top { top: 22%; right: 9%; }
 .hero-folder--bottom { bottom: 14%; left: 15%; }
