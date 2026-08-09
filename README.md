@@ -30,15 +30,8 @@ Figma for layout planning
 Live Website Link (GitHub Pages):
 https://febbieann.github.io/Portfolio/#Home
 
-
-
 GitHub Repository
-
-
-
-[Insert your GitHub Repository link here]
-
-
+https://github.com/FebbieAnn/Portfolio.git
 
 Screenshot of the Website:
 <img width="1888" height="870" alt="image" src="https://github.com/user-attachments/assets/b010c156-48ff-436d-ba73-df09932b87d4" />
