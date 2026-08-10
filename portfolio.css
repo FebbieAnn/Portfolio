@@ -8,26 +8,73 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+html,
 body {
+    margin: 0;
+    padding: 0;
     width: 100%;
-    min-height: 100vh;
     overflow-x: hidden;
-    overflow-y: visible;
 }
+
+body {
+    background: white;
+}
+
+/* =====================================================
+   RESPONSIVE PORTFOLIO CANVAS
+===================================================== */
 
 .portfolio {
     position: relative;
-    width: 100%;
-    max-width: 1440px;
-    min-height: 7200px;
+
+    width: 1440px;
+    height: 7200px;
+
     margin: 0 auto;
-    overflow: hidden;
+
+    transform-origin: top center;
 }
-html,
-body {
-    overflow-x: hidden;
-    overflow-y: visible;
+
+
+/* =====================================================
+   RESPONSIVE SCALING
+===================================================== */
+
+@media screen and (max-width: 1440px) {
+
+    .portfolio {
+        transform: scale(calc(100vw / 1440));
+
+        /*
+        Keep the layout centered and proportional.
+        */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    body {
+        /*
+        Compensates for the scaled-down portfolio height.
+        */
+        min-height: calc(7200px * (100vw / 1440));
+    }
 }
+
+
+/* =====================================================
+   VERY SMALL SCREENS
+===================================================== */
+
+@media screen and (max-width: 600px) {
+
+    .portfolio {
+        transform-origin: top left;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
 .home{
     position: relative;
 }
@@ -257,7 +304,7 @@ body {
     justify-content: center;
     width: 100vw;
     position: absolute;
-    z-index: -2;
+    z-index: -1;
 }
 .About-bg1{ 
     top: 410%;
@@ -265,7 +312,7 @@ body {
     justify-content: center;
     width: 100vw;
     position: absolute;
-    z-index: -3;
+    z-index: -1;
 }
 
 .role-track {
@@ -276,6 +323,7 @@ body {
     display: flex;
     width: max-content;
     gap: 50px;
+    z-index: 3;
 
     animation: slide 15s linear infinite;
     will-change: transform;
@@ -927,3 +975,10 @@ a:hover {
     left: 50%;
     transform: translateX(-50%);
 }
+/* @media (max-width: 1440px) {
+
+    .portfolio {
+        transform: scale(var(--scale));
+    }
+
+} */
