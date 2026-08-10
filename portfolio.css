@@ -240,7 +240,7 @@ body {
     /* position:absolute; */
     z-index: 2;
     font-family: 'jersey 10';
-    font-size: 40px;
+    font-size: 30px;
 }
 #text-one{
     position: absolute;
@@ -273,32 +273,32 @@ body {
     top: 253%;
     left: 12%;
     letter-spacing: 1px;
-    font-size: 40px;
+    font-size: 35px;
 }
 .edu-two{
     position: absolute;
     top: 270%;
     left: 12%;
     letter-spacing: 1px;
-    font-size: 40px;
+    font-size: 35px;
 }
 .description-one{
     position: absolute;
     top: 258%;
     left: 14%;
-    font-size: 30px;
+    font-size: 25px;
 }
 .description-two{
     position: absolute;
     top: 275%;
     left: 14%;
-    font-size: 30px;
+    font-size: 25px;
 }
 .description-three{
     position: absolute;
     top: 288%;
     left: 14%;
-    font-size: 30px;
+    font-size: 25px;
 }
 /* Project */
 #project-bg{
@@ -333,7 +333,7 @@ body {
 #fb-cover {
     top: 355%;
     width: 57%;
-    height: 530px;
+    height: 450px;
     z-index: 2;
     position: absolute;
     left: 21%;
@@ -486,7 +486,7 @@ body {
 
 .project-preview {
     width: 100%;
-    height: 350px;
+    height: 250px;
 
     overflow: hidden;
     cursor: pointer;
@@ -648,7 +648,7 @@ body {
 /* MESSAGE BOX */
 
 .form-group textarea {
-    height: 250px;
+    height: 200px;
     /* resize: none; */
 }
 /* SEND BUTTON */
