@@ -1,0 +1,1361 @@
+/* @font-face {
+    font-family: "Upheaval TT (BRK)";
+    src: url("/fonts/UpheavalTT.ttf") format("truetype");
+} */
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+
+    overflow-x: hidden;
+}
+
+body {
+    background: #ffffff;
+}
+
+
+
+.portfolio {
+    position: relative;
+
+    width: 1440px;
+    height: 7200px;
+
+    margin: 0 auto;
+
+    transform-origin: top left;
+}
+
+
+
+
+.home {
+    position: relative;
+}
+
+
+.nav {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+    font-family: "Jersey 10", sans-serif;
+
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.25);
+
+    position: fixed;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 10px 40px;
+    width: fit-content;
+    border-radius: 10px;
+
+    z-index: 99999;
+}
+
+
+.nav a {
+    font-size: 50px;
+    text-decoration: none;
+    color: #000000;
+}
+
+
+.home-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    margin: 0% auto;
+    z-index: 0;
+}
+
+
+.name-bg {
+    display: block;
+    margin: 6% auto 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    top: 13%;
+    z-index: 1;
+    position: absolute;
+}
+
+
+.Rectangle {
+    display: block;
+    width: 100%;
+    height: 70px;
+    top: 90.7%;
+    position: absolute;
+}
+
+
+#F1 {
+    left: 82%;
+    top: 20%;
+    position: absolute;
+    width: 10%;
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.50));
+}
+
+
+#F2 {
+    left: 20%;
+    top: 73%;
+    position: absolute;
+    width: 10%;
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.50));
+}
+
+
+#F3 {
+    left: 70%;
+    top: 70%;
+    position: absolute;
+    width: 10%;
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.50));
+}
+
+
+#Bin {
+    position: absolute;
+    top: 22%;
+    left: 10%;
+    width: 7%;
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.50));
+}
+
+
+.About-bg,
+.About-bg1 {
+    position: absolute;
+
+    left: 0;
+
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    z-index: -1;
+}
+
+
+/* FIRST BACKGROUND */
+
+.About-bg {
+    top: 100%;
+}
+
+
+/* SECOND BACKGROUND */
+
+.About-bg1 {
+    top: 410%;
+}
+
+
+.role-track {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    display: flex;
+    width: max-content;
+    gap: 50px;
+    z-index: 3;
+
+    animation: slide 15s linear infinite;
+    will-change: transform;
+}
+
+
+.role {
+    font-family: "Jersey 10", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 50px;
+
+    width: max-content;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+.dot {
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+
+    flex-shrink: 0;
+
+    position: relative;
+    top: 2px;
+}
+
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+#Notification_one {
+    top: 125%;
+    left: 55%;
+    position: absolute;
+    width: 28%;
+    filter: drop-shadow(0 0 4px black);
+    z-index: 2;
+}
+
+
+#untitled {
+    position: absolute;
+    width: 35%;
+    top: 130%;
+    z-index: 2;
+    left: 10%;
+    box-shadow: 0px 2px 6px 2px rgba(0, 0, 0, 0.25);
+}
+
+
+#Picture {
+    width: 30%;
+    left: 15%;
+    top: 148%;
+    position: absolute;
+    z-index: 2;
+    clip-path: inset(0px 10% 9% 11%);
+}
+
+
+/* =========================================
+   TEXT + GROUP 8 CONTAINER
+========================================= */
+
+.about-text-container {
+    position: absolute;
+
+    top: 160%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: clamp(320px, 44vw, 635px);
+
+    height: auto;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   GROUP 8 + TEXT
+========================================= */
+
+.about-text-container {
+    position: absolute;
+
+    top: 165%;
+    left: 70%;
+
+    transform: translateX(-50%);
+
+    width: clamp(320px, 44vw, 800px);
+    z-index: 2;
+}
+
+
+/* =========================================
+   GROUP 8
+========================================= */
+
+#text-bg-about {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    transform: rotate(-3deg);
+
+    z-index: 0;
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.text {
+    position: relative;
+
+    width: 85%;
+
+    margin: 0 auto;
+
+    padding-top: 7%;
+    padding-bottom: 7%;
+
+    font-family: "Jersey 10", sans-serif;
+
+    font-size: clamp(15px, 2.08vw, 38px);
+
+    line-height: 1.2;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   PARAGRAPHS
+========================================= */
+
+.text p {
+    width: 100%;
+
+    margin: 0;
+}
+
+
+#text-one {
+    margin-bottom: clamp(20px, 2vw, 40px);
+}
+
+
+#text-two {
+    margin-bottom: clamp(20px, 2vw, 40px);
+}
+
+
+#text-three {
+    margin-bottom: 0;
+}
+
+
+/* =====================================================
+   EXPERIENCE SECTION
+===================================================== */
+
+.experience {
+    position: absolute;
+
+    top: 245%;
+    left: 10%;
+
+    width: 35%;
+
+    aspect-ratio: 35 / 60;
+}
+
+
+/* =====================================================
+   NOTEPAD CONTAINER
+===================================================== */
+
+.notepad-container {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =====================================================
+   NOTEPAD BACKGROUND
+===================================================== */
+
+#notepad {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 40%;
+
+    z-index: 1;
+
+    box-shadow: 0px 2px 6px 2px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =====================================================
+   CONTENT INSIDE NOTEPAD
+===================================================== */
+
+.experience-content {
+    position: absolute;
+
+    top: 4.2%;
+    left: 10%;
+
+    width: clamp(100px, 28vw, 550px);
+
+    z-index: 2;
+
+    font-family: "Jersey 10", sans-serif;
+}
+
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+.edu-one,
+.edu-two {
+    margin: 0;
+
+    font-family: "Jersey 10", sans-serif;
+
+    font-size: clamp(16px, 2vw, 35px);
+
+    line-height: 1.1;
+}
+
+
+/* =====================================================
+   DESCRIPTIONS
+===================================================== */
+
+.description-one,
+.description-two,
+.description-three {
+    margin-left: 5%;
+
+    font-family: "Jersey 10", sans-serif;
+
+    font-size: clamp(10px, 1.5vw, 29px);
+    margin-top: -2%;
+    line-height: 1.1;
+}
+
+
+.description-one p,
+.description-two p,
+.description-three p {
+    margin: 0;
+}
+
+
+/* =====================================================
+   SPACING
+===================================================== */
+
+.description-one {
+    margin-top: clamp(5px, 0.5vw, 10px);
+
+    margin-bottom: clamp(3px, 0.3vw, 8px);
+}
+
+
+.edu-two {
+    margin-bottom: 2%;
+}
+
+
+.description-two {
+    margin-bottom: clamp(15px, 1vw, 25px);
+}
+
+
+/* =====================================================
+   PROJECT SECTION
+===================================================== */
+
+
+
+/* =========================
+   PROJECT TITLE BACKGROUND
+========================= */
+
+#cursor {
+    position: absolute;
+
+    width: 35%;
+
+    left: 50%;
+    top: 313%;
+
+    transform: translateX(-50%);
+}
+
+
+
+/* =========================
+   PROJECT IMAGE BACKGROUND
+========================= */
+
+#img-bg {
+    position: absolute;
+
+    width: 63%;
+
+    left: 18%;
+    top: 343%;
+
+    display: block;
+
+    margin: auto;
+
+    z-index: 2;
+}
+
+
+/* =====================================================
+   FACEBOOK COVER
+===================================================== */
+
+#card-fb-cover {
+    position: absolute;
+
+    top: 355%;
+    left: 21%;
+
+    width: 57%;
+
+    z-index: 2;
+}
+
+
+/*
+   IMPORTANT:
+   The Facebook image itself keeps
+   its original height.
+*/
+
+#card-fb-cover .project-preview {
+    width: 100%;
+    height: 500px;
+    
+    overflow: hidden;
+}
+
+
+/* =========================
+   FACEBOOK IMAGE
+========================= */
+
+#fb-cover {
+    position: static;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 15px;
+}
+
+
+/* =========================================
+   PROJECT CARDS
+========================================= */
+
+.project-card {
+    position: absolute;
+    z-index: 999;
+}
+
+/* =========================================
+   FACEBOOK COVER
+========================================= */
+
+#jisu {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid black;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+
+#card-fb-cover {
+    position: absolute;
+
+    top: 355%;
+    left: 21%;
+    width: 57%;
+
+    z-index: 2;
+}
+
+#card-fb-cover .project-preview {
+    width: 100%;
+    height: 500px;
+}
+
+/* =========================================
+   OTHER PROJECT CARDS
+========================================= */
+
+#card-jisu,
+#card-pricelist,
+#card-ssite,
+#card-pubmat,
+#card-burger,
+#card-polo,
+#card-branding,
+#card-defender,
+#card-crimson {
+    width: 18%;
+    z-index: 999;
+}
+
+/* ROW 1 */
+
+#card-jisu {
+    top: 415%;
+    left: 21%;
+}
+
+#card-pricelist {
+    top: 415%;
+    left: 40.5%;
+}
+
+#card-ssite {
+    top: 415%;
+    left: 60%;
+}
+
+/* ROW 2 */
+
+.image-modal {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    z-index: 99999;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.image-modal.show {
+    display: flex;
+}
+
+#modalImage {
+    max-width: 90vw;
+    max-height: 90vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+
+    color: white;
+    font-size: 50px;
+
+    /* cursor: pointer; */
+    z-index: 100000;
+}
+
+#card-pricelist {
+    position: absolute;
+    top: 415%;
+    left: 40.5%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-ssite {
+    position: absolute;
+    top: 415%;
+    left: 60%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-pubmat {
+    position: absolute;
+    top: 455%;
+    left: 21%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-burger {
+    position: absolute;
+    top: 455%;
+    left: 40.5%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-polo {
+    position: absolute;
+    top: 455%;
+    left: 60%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-branding {
+    position: absolute;
+    top: 495%;
+    left: 21%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-defender {
+    position: absolute;
+    top: 495%;
+    left: 40%;
+    width: 18%;
+    z-index: 999;
+}
+
+#card-crimson {
+    position: absolute;
+    top: 495%;
+    left: 60%;
+    width: 18%;
+    z-index: 999;
+}
+
+
+/* =========================
+   PROJECT PREVIEW
+========================= */
+
+.project-preview {
+    width: 100%;
+    height: 250px;
+
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+/* =========================
+   ALL PROJECT IMAGES
+========================= */
+
+.project-preview img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 3px solid black;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+
+/* =========================
+   HOVER
+========================= */
+
+.project-preview:hover img {
+    transform: scale(1.08);
+    filter: brightness(0.6);
+}
+
+/* =====================================================
+   PROJECT SIDE DECORATIONS
+===================================================== */
+
+#PS {
+    width: 5.3%;
+
+    top: 340%;
+
+    position: absolute;
+
+    left: 10%;
+}
+
+
+#tools {
+    position: absolute;
+
+    top: 350%;
+    left: 84%;
+
+    width: 7%;
+}
+
+
+#interest {
+    width: 7%;
+
+    top: 415%;
+    left: 84%;
+
+    position: absolute;
+}
+
+
+#ai {
+    width: 7%;
+
+    left: 84%;
+
+    top: 470%;
+
+    position: absolute;
+}
+
+
+#figma {
+    position: absolute;
+
+    top: 551%;
+    left: 22%;
+
+    z-index: 2;
+}
+
+
+/* =====================================================
+   IMAGE MODAL
+===================================================== */
+
+.image-modal {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    z-index: 99999;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* SHOW MODAL */
+
+.image-modal.show {
+    display: flex;
+}
+
+
+/* MODAL IMAGE */
+
+#modalImage {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 90vw;
+    max-height: 90vh;
+
+    object-fit: contain;
+}
+
+
+/* CLOSE BUTTON */
+
+.close-modal {
+    position: absolute;
+
+    top: 20px;
+    right: 35px;
+
+    font-size: 50px;
+
+    color: white;
+
+    cursor: pointer;
+
+    z-index: 100000;
+}
+
+
+
+
+/* =====================================================
+   PROJECT PREVIEW
+===================================================== */
+
+.project-preview {
+    width: 100%;
+    height: 250px;
+
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   ALL PROJECT IMAGES
+===================================================== */
+
+.project-preview img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 3px solid black;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+
+/* =====================================================
+   HOVER
+===================================================== */
+
+.project-preview:hover img {
+    transform: scale(1.08);
+    filter: brightness(0.6);
+}
+
+
+#PS {
+    width: 5.3%;
+    top: 340%;
+    position: absolute;
+    left: 10%;
+}
+
+
+#tools {
+    position: absolute;
+    top: 350%;
+    left: 84%;
+    width: 7%;
+}
+
+
+#figma {
+    position: absolute;
+    top: 551%;
+    left: 22%;
+    z-index: 2;
+}
+
+
+#interest {
+    width: 7%;
+    top: 415%;
+    left: 84%;
+    position: absolute;
+}
+
+
+#ai {
+    width: 7%;
+    left: 84%;
+    top: 470%;
+    position: absolute;
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+#Contact-bg {
+    position: absolute;
+    top: 580%;
+    width: 35%;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg) ;
+}
+
+
+#Contact-notepad {
+    position: absolute;
+    top: 610%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65%;
+    height: auto;
+    display: block;
+    box-shadow: 0px 2px 6px 2px rgba(0, 0, 0, 0.20);
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+
+.form-group input,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 12px 15px;
+
+    font-family: "Jersey 10";
+    font-size: 30px;
+
+    border: 2px solid rgb(99, 98, 98);
+    background-color: #f0f0f0;
+    border-radius: 10px;
+
+    outline: none;
+}
+
+
+.form-group textarea {
+    height: 150px;
+}
+
+
+.contact-form button {
+    padding: 12px 30px;
+
+    font-family: "Jersey 10";
+    font-size: 30px;
+
+    color: white;
+    background-color: #000182;
+
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 100%;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.contact-form button:hover {
+    transform: scale(1.05);
+}
+
+
+.contact-form {
+    position: absolute;
+    top: 627%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 700px;
+}
+
+
+#behance {
+    position: absolute;
+    width: 3.5%;
+    top: 711.5%;
+    left: 60%;
+    z-index: 2;
+}
+
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 35px;
+    font-family: "jersey 10";
+}
+
+
+a:hover {
+    color: #f50606;
+}
+
+
+.email-acc {
+    top: 713%;
+    position: absolute;
+    z-index: 2;
+    left: 31%;
+}
+
+
+.behance-acc {
+    top: 713.5%;
+    position: absolute;
+    z-index: 2;
+    left: 65%;
+}
+
+
+#mail {
+    position: absolute;
+    width: 3.5%;
+    top: 711.5%;
+    z-index: 2;
+    left: 25%;
+}
+
+
+#footer {
+    top: 710%;
+    position: absolute;
+    width: 100%;
+    height: 13%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* =====================================================
+   MOBILE LAYOUT
+===================================================== */
+
+@media screen and (max-width: 700px) {
+
+    .About {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        gap: clamp(30px, 8vw, 70px);
+
+        padding: 5vw;
+    }
+
+
+    /* PICTURE */
+
+    #untitled {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: clamp(220px, 75vw, 450px);
+
+        margin: 0 auto;
+
+        order: 1;
+    }
+
+
+    #Picture {
+        position: absolute;
+
+        top: auto;
+        left: 50%;
+
+        width: clamp(180px, 60vw, 350px);
+
+        transform: translateX(-50%);
+
+        z-index: 3;
+    }
+
+
+    /* NOTEPAD */
+
+    .experience {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: clamp(280px, 90vw, 600px);
+
+        aspect-ratio: auto;
+
+        margin: 0 auto;
+
+        order: 2;
+    }
+
+
+    .notepad-container {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+    }
+
+
+    #notepad {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        height: auto;
+
+        display: block;
+    }
+
+
+    .experience-content {
+        position: absolute;
+
+        top: 8%;
+        left: 10%;
+
+        width: 80%;
+
+        z-index: 2;
+
+        font-family: "Jersey 10", sans-serif;
+
+        font-size: clamp(12px, 3.5vw, 25px);
+
+        line-height: 1.15;
+    }
+
+
+    /* NOTIFICATION */
+
+    #Notification_one {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: clamp(220px, 75vw, 450px);
+
+        margin: 0 auto;
+
+        order: 3;
+
+        filter: drop-shadow(0 0 4px black);
+    }
+
+
+    /* GROUP 8 + TEXT */
+
+    .about-text-container {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        transform: none;
+
+        width: clamp(280px, 90vw, 650px);
+
+        margin: 0 auto;
+
+        order: 4;
+    }
+
+
+    #text-bg-about {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        transform: rotate(-3deg);
+
+        z-index: 0;
+    }
+
+
+    .text {
+        position: relative;
+
+        width: 85%;
+
+        margin: 0 auto;
+
+        padding-top: 8%;
+        padding-bottom: 8%;
+
+        font-family: "Jersey 10", sans-serif;
+
+        font-size: clamp(14px, 3.8vw, 26px);
+
+        line-height: 1.2;
+
+        z-index: 2;
+    }
+}

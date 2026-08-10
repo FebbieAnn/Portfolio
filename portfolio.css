@@ -1,4 +1,4 @@
-/* @font-face {
+﻿/* @font-face {
     font-family: "Upheaval TT (BRK)";
     src: url("/fonts/UpheavalTT.ttf") format("truetype");
 } */
@@ -8,73 +8,26 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-html,
 body {
-    margin: 0;
-    padding: 0;
     width: 100%;
+    min-height: 100vh;
     overflow-x: hidden;
+    overflow-y: visible;
 }
-
-body {
-    background: white;
-}
-
-/* =====================================================
-   RESPONSIVE PORTFOLIO CANVAS
-===================================================== */
 
 .portfolio {
     position: relative;
-
-    width: 1440px;
-    height: 7200px;
-
+    width: 100%;
+    max-width: 1440px;
+    min-height: 7200px;
     margin: 0 auto;
-
-    transform-origin: top center;
+    overflow: hidden;
 }
-
-
-/* =====================================================
-   RESPONSIVE SCALING
-===================================================== */
-
-@media screen and (max-width: 1440px) {
-
-    .portfolio {
-        transform: scale(calc(100vw / 1440));
-
-        /*
-        Keep the layout centered and proportional.
-        */
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    body {
-        /*
-        Compensates for the scaled-down portfolio height.
-        */
-        min-height: calc(7200px * (100vw / 1440));
-    }
+html,
+body {
+    overflow-x: hidden;
+    overflow-y: visible;
 }
-
-
-/* =====================================================
-   VERY SMALL SCREENS
-===================================================== */
-
-@media screen and (max-width: 600px) {
-
-    .portfolio {
-        transform-origin: top left;
-        margin-left: 0;
-        margin-right: 0;
-    }
-}
-
 .home{
     position: relative;
 }
@@ -84,26 +37,26 @@ body {
     align-items: center;
     gap: 60px;
 
-    font-size: 40px;
     font-family: "Jersey 10", sans-serif;
-
+    
     background-color: rgba(255, 255, 255, 0.8);
     box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.25);
-
+    
     position: fixed;
     top: 40px;
     left: 50%;
     transform: translateX(-50%);
-
+    
     padding: 10px 30px;
     width: fit-content;
     border-radius: 10px;
-
+    
     z-index: 99999;
 
 }
 .nav a{
     text-decoration: none;
+    font-size: 50px;
     color: #000000;
 }
 
@@ -135,91 +88,7 @@ body {
     position: absolute;
 }
 
-.ESCOTO{
-    font-family: 'Upheaval TT (BRK)', sans-serif ;
-    text-align: center;
-    font-size: 210px;
-    top: 24%;
-    left: -10px;
-    z-index: 2;
-    transform: translateX(-50%);
-    left: 50%;
-    letter-spacing: -37px;
-    position: absolute;
-}
-.Febbie{
-    font-family: 'Upheaval TT (BRK)', sans-serif ;
-    font-size: 160px;
-    top: 47%;
-    z-index: 2;
-    letter-spacing: -30px;
-    left: 22%;
-    position: absolute;
-} 
-#Ee{
-    color: rgb(255, 255, 30);
-    -webkit-text-stroke: 2px black;
-}
-.S{
-    color: #FF1952;
-    -webkit-text-stroke: 2px black;
-}
-.C{
-    color: #00C524;
-    -webkit-text-stroke: 2px black;
-}
-#OO{
-    color: #FF3C01;
-    -webkit-text-stroke: 2px black;
-}
-.T{
-    color: #8800FF;
-    -webkit-text-stroke: 2px black;
-}
-#O{
-    color: #ff00bf;
-    -webkit-text-stroke: 2px black;
-}
-.F{
-    color: #A500CE;
-    -webkit-text-stroke: 2px black;
-}
 
-.B{
-    color: #0066FF;
-    -webkit-text-stroke: 2px black;
-}
-
-.I{
-    color: #ff9900;
-    -webkit-text-stroke: 2px black;
-}
-.E{
-    color: #00CCB9;
-    -webkit-text-stroke: 2px black;
-}
-.A{
-    color: #FF4D4E;
-    -webkit-text-stroke: 2px black;
-}
-#N {
-    color: #ff7402;
-    -webkit-text-stroke: 2px black;
-}
-#NN {
-    color: #FF86EA;
-    -webkit-text-stroke: 2px black;
-}
-
-.Ann{
-    font-family: 'Upheaval TT (BRK)', sans-serif ;
-    font-size: 160px;
-    z-index: 2;
-    letter-spacing: -30px;
-    left: 60%;
-    top: 47%;
-    position: absolute;
-} 
 
 .Rectangle{
     display: block;
@@ -256,46 +125,7 @@ body {
     width: 7%;
     filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.50));
 }
-#Recycle{
-    position: absolute;
-    letter-spacing: 3px;
-    font-family: "jersey 10", 'sans-serif';
-    font-size: 30px;
-    color: white;
-    top: 37%;
-    left: 8.7%;
-    text-shadow: 4px 4px 8px black;
-}
-#Contact{
-    position: absolute;
-    letter-spacing: 3px;
-    font-family: "jersey 10", 'sans-serif';
-    font-size: 30px;
-    color: white;
-    top: 37%;
-    left: 83.5%;
-    text-shadow: 4px 4px 8px black;
-}
-#Project{
-    position: absolute;
-    letter-spacing: 3px;
-    font-family: "jersey 10", 'sans-serif';
-    font-size: 30px;
-    color: white;
-    top: 87%;
-    left: 72%;
-    text-shadow: 4px 4px 8px black;
-}
-#About{
-    position: absolute;
-    letter-spacing: 3px;
-    font-family: "jersey 10", 'sans-serif';
-    font-size: 30px;
-    color: white;
-    top: 90%;
-    left: 20.5%;
-    text-shadow: 4px 4px 8px black;
-}
+
 
 .About-bg{
     margin: auto;
@@ -304,16 +134,10 @@ body {
     justify-content: center;
     width: 100vw;
     position: absolute;
-    z-index: -1;
+    z-index: -2;
+
 }
-.About-bg1{ 
-    top: 410%;
-    display: block;
-    justify-content: center;
-    width: 100vw;
-    position: absolute;
-    z-index: -1;
-}
+
 
 .role-track {
     position: absolute;
@@ -323,7 +147,6 @@ body {
     display: flex;
     width: max-content;
     gap: 50px;
-    z-index: 3;
 
     animation: slide 15s linear infinite;
     will-change: transform;
@@ -367,52 +190,16 @@ body {
 }
 
 #Notification_one{
-    top: 125%;
+    top: 115%;
     left: 55%;
     position: absolute;
-    width: 28%; 
+    width: 33%; 
     filter: drop-shadow(0 0 4px  black);
     z-index: 2;
 }
-#Notification_two{
-    top: 120%;
-    left: 53%;
-    width: 28%;
-    position: absolute;
-    filter: drop-shadow(0 0 4px  black);
-    
-}
-#Who{
-    top: 121%;
-    left: 54%;
-    width: 7%;
-    position: absolute;
-    z-index: 2;
-}
-#About-me{ 
-    top: 135%;
-    left: 56.5%;
-    width: 25%;
-    position: absolute;
-    z-index: 2;
-}
-#ok{
-    font-family: 'jersey 10';
-    top: 143%;
-    left: 67.5%;
-    font-size: 47px;
-    position: absolute;
-    z-index: 2;
-}
-#me{
-    font-size: 35px;
-    font-family: 'jersey 10';
-    left: 56%;
-    top: 124.5%;
-    position: absolute;
-    color: rgb(253, 250, 250);
-    z-index: 2;
-}
+
+
+
 #untitled{
     position: absolute;
     width: 35%;
@@ -421,14 +208,7 @@ body {
     left: 10%;
     box-shadow: 0px 2px 6px 2px rgba(0,0,0,0.25);
 }
-#Picture{
-    width: 30%;
-    left: 15%;
-    top: 148%;
-    position: absolute;
-    z-index: 2;
-    clip-path: inset(0px 10% 9% 11%);
-}
+
 #text-bg-about{
     width: 44%;
     left: 50%;
@@ -452,11 +232,15 @@ body {
     position: absolute;
     z-index: 2;
 }
+
+
+
+
 .text{
     /* position:absolute; */
     z-index: 2;
     font-family: 'jersey 10';
-    font-size: 30px;
+    font-size: 40px;
 }
 #text-one{
     position: absolute;
@@ -477,6 +261,10 @@ body {
     top: 242%;
     width: 30%;
 }
+
+
+
+
 .experience{
     font-family: 'jersey 10';
 }
@@ -485,32 +273,32 @@ body {
     top: 253%;
     left: 12%;
     letter-spacing: 1px;
-    font-size: 30px;
+    font-size: 40px;
 }
 .edu-two{
     position: absolute;
     top: 270%;
     left: 12%;
     letter-spacing: 1px;
-    font-size: 30px;
+    font-size: 40px;
 }
 .description-one{
     position: absolute;
     top: 258%;
     left: 14%;
-    font-size: 25px;
+    font-size: 30px;
 }
 .description-two{
     position: absolute;
     top: 275%;
     left: 14%;
-    font-size: 25px;
+    font-size: 30px;
 }
 .description-three{
     position: absolute;
     top: 288%;
     left: 14%;
-    font-size: 25px;
+    font-size: 30px;
 }
 /* Project */
 #project-bg{
@@ -545,7 +333,7 @@ body {
 #fb-cover {
     top: 355%;
     width: 57%;
-    height: 400px;
+    height: 530px;
     z-index: 2;
     position: absolute;
     left: 21%;
@@ -562,25 +350,6 @@ body {
     z-index: 999;
 }
 
-
-/* CROPPED PREVIEW */
-/* .jisu-preview {
-    width: 100%;
-    height: 250px;
-
-    overflow: hidden;
-
-    cursor: pointer;
-} */
-
-
-/* IMAGE */
-/* .jisu-preview {
-    width: 100%;
-    height: 250px;
-
-    /* overflow: hidden; */
-    /* cursor: pointer; */
 
 
 #jisu {
@@ -601,15 +370,6 @@ body {
         transform 0.3s ease,
         filter 0.3s ease;
 }
-
-/* #card-jisu:hover #jisu {
-    transform: scale(1.08);
-    filter: brightness(0.6);
-} */
-
-
-   /* IMAGE MODAL */
-/* click to view */
 
 .image-modal {
     display: none;
@@ -726,7 +486,7 @@ body {
 
 .project-preview {
     width: 100%;
-    height: 250px;
+    height: 350px;
 
     overflow: hidden;
     cursor: pointer;
@@ -780,7 +540,8 @@ body {
 #figma{
     position: absolute;
     top: 551%;
-    left: 22%;
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 2;
 }
 #interest{
@@ -847,16 +608,9 @@ body {
     top: 580%;
     width: 35%;
     left: 50%;
-    transform: translateX(-50%) rotate(-4deg);;
+    transform: translateX(-50%) rotate(-3deg);
 }
-.mycontact{
-    top: 582.5%;
-    position: absolute;
-    font-family: 'jersey 10';
-    font-size: 110px;
-    left: 50%;
-    transform: translateX(-50%);
-}
+
 #Contact-notepad{
     position: absolute;
     top: 610%;
@@ -894,7 +648,7 @@ body {
 /* MESSAGE BOX */
 
 .form-group textarea {
-    height: 150px;
+    height: 250px;
     /* resize: none; */
 }
 /* SEND BUTTON */
@@ -927,7 +681,7 @@ body {
     left: 50%;
     transform: translateX(-50%);
 
-    width: 700px;
+    width: 900px;
 }
 #behance{
     position: absolute;
@@ -947,14 +701,16 @@ a:hover {
     color: #f50606;
 }
 .email-acc{
-    top: 713.5%;
+    top: 714.2%;
     position: absolute;
     z-index: 2;
     left: 25%;
+    letter-spacing: 1px;
 }
 
 .behance-acc{
-    top: 713.5%;
+    letter-spacing: 1px;
+    top: 714.2%;
     position: absolute;
     z-index: 2;
     left: 65%;
@@ -975,10 +731,3 @@ a:hover {
     left: 50%;
     transform: translateX(-50%);
 }
-/* @media (max-width: 1440px) {
-
-    .portfolio {
-        transform: scale(var(--scale));
-    }
-
-} */
