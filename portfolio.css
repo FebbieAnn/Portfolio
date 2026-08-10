@@ -56,7 +56,7 @@ body {
 }
 .nav a{
     text-decoration: none;
-    font-size: 50px;
+    font-size: 40px;
     color: #000000;
 }
 
@@ -677,11 +677,11 @@ body {
 }
 .contact-form {
     position: absolute;
-    top: 627%;
+    top: 625%;
     left: 50%;
     transform: translateX(-50%);
 
-    width: 900px;
+    width: 750px;
 }
 #behance{
     position: absolute;
